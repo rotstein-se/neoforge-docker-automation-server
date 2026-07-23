@@ -1,0 +1,12 @@
+services:
+  minecraft:
+    image: ludks1/neoforge-server:latest
+    container_name: minecraft-server
+    ports:
+      - "25565:25565"
+    volumes:
+      - minecraft-world:/minecraft/world
+    restart: unless-stopped
+
+volumes:
+  minecraft-world:
